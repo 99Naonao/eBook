@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>眠加深睡房 · 一件会升值的家庭资产</title>
-    <meta name="description" content="眠加深睡房，一件会升值的家庭资产。陪着你，好好睡。">
+    <title>眠加健康深睡房 · 一件会升值的家庭资产</title>
+    <meta name="description" content="眠加健康深睡房，一件会升值的家庭资产。陪着你，好好睡。">
 
     <!-- GSAP动画库 -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
@@ -171,6 +171,7 @@
         }
 
         .title-gold {
+            font-size: 1.5rem;
             color: var(--gold);
         }
 
@@ -251,7 +252,7 @@
         }
 
         .standard-number {
-            font-size: 0.75rem;
+            font-size: 1rem;
             color: var(--gold);
             letter-spacing: 0.2em;
             margin-bottom: 0.5rem;
@@ -615,14 +616,18 @@
     <!-- 第1屏 封面 -->
     <section class="screen" id="screen-1">
         <div class="bg-layer">
-            <img src="images/screen1-cover.jpg" alt="晨光卧室">
+            <picture>
+                <source srcset="images/screen1-cover-mobile.jpg" media="(max-width: 767px)">
+                <source srcset="images/screen1-cover.jpg" media="(min-width: 768px)">
+                <img src="images/screen1-cover.jpg" alt="晨光卧室">
+            </picture>
         </div>
         <div class="bg-overlay"></div>
 
         <div class="content">
             <div class="brand animate-in">中数科技 · 眠加</div>
             <h1 class="title animate-in">
-                眠加深睡房<br>
+                眠加健康深睡房<br>
                 <span class="title-gold">一件会升值的家庭资产</span>
             </h1>
             <p class="slogan animate-in">陪着你，好好睡</p>
@@ -637,7 +642,11 @@
     <!-- 第2屏 核心概念 -->
     <section class="screen" id="screen-2">
         <div class="bg-layer">
-            <img src="images/screen2-family.jpg" alt="家族三代">
+            <picture>
+                <source srcset="images/screen2-family-mobile.jpg" media="(max-width: 767px)">
+                <source srcset="images/screen2-family.jpg" media="(min-width: 768px)">
+                <img src="images/screen2-family.jpg" alt="家族三代" loading="lazy">
+            </picture>
         </div>
         <div class="bg-overlay"></div>
 
@@ -647,7 +656,7 @@
             <div class="animate-in">
                 <p class="text">房产会升值，但可能贬值<br>股票会升值，但可能亏损</p>
                 <p class="quote">唯有家人的健康，<br>是永远不会贬值的投资。</p>
-                <p class="text">眠加深睡房，不是一件消费品，而是一件会升值的家庭资产——</p>
+                <p class="text">眠加健康深睡房，不是一件消费品，而是一件会升值的家庭资产——</p>
             </div>
 
             <div class="animate-in" style="margin-top: 2rem;">
@@ -665,7 +674,11 @@
     <!-- 第3屏 致传承者 -->
     <section class="screen" id="screen-3">
         <div class="bg-layer">
-            <img src="images/screen3-study.jpg" alt="深夜书房">
+            <picture>
+                <source srcset="images/screen3-study-mobile.jpg" media="(max-width: 767px)">
+                <source srcset="images/screen3-study.jpg" media="(min-width: 768px)">
+                <img src="images/screen3-study.jpg" alt="深夜书房" loading="lazy">
+            </picture>
         </div>
         <div class="bg-overlay"></div>
 
@@ -686,7 +699,11 @@
     <!-- 第4屏 隐形焦虑 -->
     <section class="screen" id="screen-4">
         <div class="bg-layer">
-            <img src="images/screen4-anxiety.jpg" alt="深夜焦虑">
+            <picture>
+                <source srcset="images/screen4-anxiety-mobile.jpg" media="(max-width: 767px)">
+                <source srcset="images/screen4-anxiety.jpg" media="(min-width: 768px)">
+                <img src="images/screen4-anxiety.jpg" alt="深夜焦虑" loading="lazy">
+            </picture>
         </div>
         <div class="bg-overlay"></div>
 
@@ -719,7 +736,11 @@
     <!-- 第5屏 数据洞察 -->
     <section class="screen" id="screen-5">
         <div class="bg-layer">
-            <img src="images/screen5-data.jpg" alt="数据洞察">
+            <picture>
+                <source srcset="images/screen5-data-mobile.jpg" media="(max-width: 767px)">
+                <source srcset="images/screen5-data.jpg" media="(min-width: 768px)">
+                <img src="images/screen5-data.jpg" alt="数据洞察" loading="lazy">
+            </picture>
         </div>
         <div class="bg-overlay"></div>
 
@@ -757,7 +778,11 @@
     <!-- 第6屏 圈层共识 -->
     <section class="screen" id="screen-6">
         <div class="bg-layer">
-            <img src="images/screen6-circle.jpg" alt="私董会">
+            <picture>
+                <source srcset="images/screen6-circle-mobile.jpg" media="(max-width: 767px)">
+                <source srcset="images/screen6-circle.jpg" media="(min-width: 768px)">
+                <img src="images/screen6-circle.jpg" alt="私董会" loading="lazy">
+            </picture>
         </div>
         <div class="bg-overlay"></div>
 
@@ -785,7 +810,11 @@
     <!-- 第7屏 五维概述 -->
     <section class="screen" id="screen-7">
         <div class="bg-layer">
-            <img src="images/screen7-five.jpg" alt="五维概述">
+            <picture>
+                <source srcset="images/screen7-five-mobile.jpg" media="(max-width: 767px)">
+                <source srcset="images/screen7-five.jpg" media="(min-width: 768px)">
+                <img src="images/screen7-five.jpg" alt="五维概述" loading="lazy">
+            </picture>
         </div>
         <div class="bg-overlay"></div>
 
@@ -803,7 +832,7 @@
                 <div class="standard-card" onclick="openModal('standard2')">
                     <div class="standard-number">标准二</div>
                     <div class="standard-title">材料即态度</div>
-                    <div class="standard-desc">全屋聚乳酸（PLA）生物基新材料</div>
+                    <div class="standard-desc">全屋聚乳酸（PLA）植物基新材料</div>
                     <div class="standard-cta">查看详情 →</div>
                 </div>
 
@@ -836,7 +865,11 @@
     <!-- 第8-12屏 五维详情（简洁版，详情在弹窗） -->
     <section class="screen" id="screen-8">
         <div class="bg-layer">
-            <img src="images/screen8-forest.jpg" alt="阿尔卑斯森林">
+            <picture>
+                <source srcset="images/screen8-forest-mobile.jpg" media="(max-width: 767px)">
+                <source srcset="images/screen8-forest.jpg" media="(min-width: 768px)">
+                <img src="images/screen8-forest.jpg" alt="阿尔卑斯森林" loading="lazy">
+            </picture>
         </div>
         <div class="bg-overlay"></div>
 
@@ -852,7 +885,11 @@
 
     <section class="screen" id="screen-9">
         <div class="bg-layer">
-            <img src="images/screen9-material.jpg" alt="PLA材料">
+            <picture>
+                <source srcset="images/screen9-material-mobile.jpg" media="(max-width: 767px)">
+                <source srcset="images/screen9-material.jpg" media="(min-width: 768px)">
+                <img src="images/screen9-material.jpg" alt="PLA材料" loading="lazy">
+            </picture>
         </div>
         <div class="bg-overlay"></div>
 
@@ -868,7 +905,11 @@
 
     <section class="screen" id="screen-10">
         <div class="bg-layer">
-            <img src="images/screen10-support.jpg" alt="脊柱支撑">
+            <picture>
+                <source srcset="images/screen10-support-mobile.jpg" media="(max-width: 767px)">
+                <source srcset="images/screen10-support.jpg" media="(min-width: 768px)">
+                <img src="images/screen10-support.jpg" alt="脊柱支撑" loading="lazy">
+            </picture>
         </div>
         <div class="bg-overlay"></div>
 
@@ -884,7 +925,11 @@
 
     <section class="screen" id="screen-11">
         <div class="bg-layer">
-            <img src="images/screen11-smart.jpg" alt="智能监测">
+            <picture>
+                <source srcset="images/screen11-smart-mobile.jpg" media="(max-width: 767px)">
+                <source srcset="images/screen11-smart.jpg" media="(min-width: 768px)">
+                <img src="images/screen11-smart.jpg" alt="智能监测" loading="lazy">
+            </picture>
         </div>
         <div class="bg-overlay"></div>
 
@@ -900,7 +945,11 @@
 
     <section class="screen" id="screen-12">
         <div class="bg-layer">
-            <img src="images/screen12-space.jpg" alt="深睡房空间">
+            <picture>
+                <source srcset="images/screen12-space-mobile.jpg" media="(max-width: 767px)">
+                <source srcset="images/screen12-space.jpg" media="(min-width: 768px)">
+                <img src="images/screen12-space.jpg" alt="深睡房空间" loading="lazy">
+            </picture>
         </div>
         <div class="bg-overlay"></div>
 
@@ -908,7 +957,7 @@
             <div class="brand animate-in">标准五</div>
             <h2 class="title animate-in">空间即疗愈场</h2>
             <p class="quote animate-in">"这不是装修一个房间，而是构建一座家庭健康堡垒。"</p>
-            <p class="text animate-in">五维协同，睡眠报告可视化，中医专家解读+个性化建议</p>
+            <p class="text animate-in">五维协同，睡眠报告可视化，睡眠专家解读+个性化建议</p>
             <button class="detail-btn animate-in" onclick="openModal('standard5')">查看完整方案</button>
             <p class="slogan animate-in">陪着你，好好睡</p>
         </div>
@@ -917,12 +966,16 @@
     <!-- 第13屏 资产价值总结 -->
     <section class="screen" id="screen-13">
         <div class="bg-layer">
-            <img src="images/screen13-value.jpg" alt="资产价值总结">
+            <picture>
+                <source srcset="images/screen13-value-mobile.jpg" media="(max-width: 767px)">
+                <source srcset="images/screen13-value.jpg" media="(min-width: 768px)">
+                <img src="images/screen13-value.jpg" alt="资产价值总结" loading="lazy">
+            </picture>
         </div>
         <div class="bg-overlay" style="background: rgba(26, 26, 46, 0.95);"></div>
 
         <div class="content">
-            <h2 class="title animate-in">眠加深睡房<br><span class="title-gold">一件会升值的家庭资产</span></h2>
+            <h2 class="title animate-in">眠加健康深睡房<br><span class="title-gold">一件会升值的家庭资产</span></h2>
 
             <div class="animate-in">
                 <div class="standard-card">
@@ -954,7 +1007,11 @@
     <!-- 第14屏 中数实力 -->
     <section class="screen" id="screen-14">
         <div class="bg-layer">
-            <img src="images/screen14-lib.jpg" alt="中数实力">
+            <picture>
+                <source srcset="images/screen14-lib-mobile.jpg" media="(max-width: 767px)">
+                <source srcset="images/screen14-lib.jpg" media="(min-width: 768px)">
+                <img src="images/screen14-lib.jpg" alt="中数实力" loading="lazy">
+            </picture>
         </div>
         <div class="bg-overlay"></div>
 
@@ -993,7 +1050,11 @@
     <!-- 第15屏 真实证言 -->
     <section class="screen" id="screen-15">
         <div class="bg-layer">
-            <img src="images/screen15-testimonial.jpg" alt="客户证言">
+            <picture>
+                <source srcset="images/screen15-testimonial-mobile.jpg" media="(max-width: 767px)">
+                <source srcset="images/screen15-testimonial.jpg" media="(min-width: 768px)">
+                <img src="images/screen15-testimonial.jpg" alt="客户证言" loading="lazy">
+            </picture>
         </div>
         <div class="bg-overlay"></div>
 
@@ -1024,7 +1085,11 @@
     <!-- 第16屏 深睡房家族礼遇 -->
     <section class="screen" id="screen-16">
         <div class="bg-layer">
-            <img src="images/screen16-service.jpg" alt="家族礼遇">
+            <picture>
+                <source srcset="images/screen16-service-mobile.jpg" media="(max-width: 767px)">
+                <source srcset="images/screen16-service.jpg" media="(min-width: 768px)">
+                <img src="images/screen16-service.jpg" alt="家族礼遇" loading="lazy">
+            </picture>
         </div>
         <div class="bg-overlay"></div>
 
@@ -1044,7 +1109,7 @@
 
                 <div class="standard-card">
                     <div class="standard-title">专家通道</div>
-                    <p class="standard-desc">名中医专家绿色通道，优先预约，无需等待</p>
+                    <p class="standard-desc">睡眠专家绿色通道，优先预约，无需等待</p>
                 </div>
 
                 <div class="standard-card">
@@ -1070,12 +1135,16 @@
     <!-- 第17屏 轻体验工具 -->
     <section class="screen" id="screen-17">
         <div class="bg-layer">
-            <img src="images/screen17-experience.jpg" alt="体验工具">
+            <picture>
+                <source srcset="images/screen17-experience-mobile.jpg" media="(max-width: 767px)">
+                <source srcset="images/screen17-experience.jpg" media="(min-width: 768px)">
+                <img src="images/screen17-experience.jpg" alt="体验工具" loading="lazy">
+            </picture>
         </div>
         <div class="bg-overlay"></div>
 
         <div class="content">
-            <h2 class="title animate-in">三件式轻体验工具<br><span class="title-gold">现场感受资产价值</span></h2>
+            <h2 class="title animate-in">三种轻体验工具<br><span class="title-gold">现场感受资产价值</span></h2>
 
             <div class="animate-in">
                 <div class="standard-card">
@@ -1084,7 +1153,7 @@
                 </div>
 
                 <div class="standard-card">
-                    <div class="standard-title">PLA触感卡</div>
+                    <div class="standard-title">PLA触感绒</div>
                     <p class="standard-desc">亲手触摸"会呼吸的被子"，感受温润无静电的质地</p>
                 </div>
 
@@ -1102,7 +1171,11 @@
     <!-- 第18屏 愿景 -->
     <section class="screen" id="screen-18">
         <div class="bg-layer">
-            <img src="images/screen18-vision.jpg" alt="家族传承">
+            <picture>
+                <source srcset="images/screen18-vision-mobile.jpg" media="(max-width: 767px)">
+                <source srcset="images/screen18-vision.jpg" media="(min-width: 768px)">
+                <img src="images/screen18-vision.jpg" alt="家族传承" loading="lazy">
+            </picture>
         </div>
         <div class="bg-overlay"></div>
 
@@ -1111,17 +1184,16 @@
 
             <div class="animate-in">
                 <p class="text">您为家族积累的财富，可以传承给下一代。但更重要的是，传承一种健康的生活方式，一种"预防优于治疗"的智慧。</p>
-                <p class="quote">眠加深睡房，这件会升值的家庭资产，愿成为您家族健康传承的起点。</p>
+                <p class="quote">眠加健康深睡房，这件会升值的家庭资产，愿成为您家族健康传承的起点。</p>
                 <p class="text">让每一个家庭成员，都能在夜晚得到真正的修复，在白天拥有最佳的状态，在岁月中保持身心的平衡。</p>
             </div>
 
             <div class="animate-in" style="margin-top: 2rem; padding: 1.5rem; border-top: 1px solid rgba(212, 175, 55, 0.3);">
                 <p class="text" style="text-align: center; color: var(--gold);">我们的目标</p>
                 <p class="text" style="text-align: center; font-size: 0.875rem;">
-                    » 服务10,000个高净值家庭<br>
+                    » 服务10,0000+高净值家庭<br>
                     » 建立100家深睡房体验中心<br>
                     » 培养1,000名睡眠健康顾问<br>
-                    » 设立家族健康传承基金
                 </p>
             </div>
 
@@ -1132,14 +1204,18 @@
     <!-- 第19屏 封底 -->
     <section class="screen" id="screen-19">
         <div class="bg-layer">
-            <img src="images/screen19-ending.jpg" alt="暮色卧室">
+            <picture>
+                <source srcset="images/screen19-ending-mobile.jpg" media="(max-width: 767px)">
+                <source srcset="images/screen19-ending.jpg" media="(min-width: 768px)">
+                <img src="images/screen19-ending.jpg" alt="暮色卧室" loading="lazy">
+            </picture>
         </div>
         <div class="bg-overlay"></div>
 
         <div class="content">
             <div class="brand animate-in">中数科技 · 眠加</div>
             <h1 class="title animate-in">
-                眠加深睡房<br>
+                眠加健康深睡房<br>
                 <span class="title-gold">一件会升值的家庭资产</span>
             </h1>
             <p class="slogan animate-in" style="font-size: 1.5rem;">陪着你，好好睡</p>
@@ -1190,20 +1266,19 @@
         gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
 
         // 动画初始化
-        document.querySelectorAll('.animate-in').forEach((el, index) => {
+        document.querySelectorAll('.animate-in').forEach((el) => {
             gsap.fromTo(el,
-                { opacity: 0, y: 30 },
+                { opacity: 0, y: 20 },
                 {
                     opacity: 1,
                     y: 0,
-                    duration: 0.8,
+                    duration: 0.45,
                     ease: 'power2.out',
                     scrollTrigger: {
                         trigger: el,
-                        start: 'top 85%',
+                        start: 'top 92%',
                         toggleActions: 'play none none none'
-                    },
-                    delay: index * 0.1
+                    }
                 }
             );
         });
@@ -1262,7 +1337,7 @@
                 title: '标准二：材料即态度',
                 content: `
                     <div class="modal-section">
-                        <div class="modal-section-title">PLA生物基材料</div>
+                        <div class="modal-section-title">PLA植物基材料</div>
                         <div class="modal-data">
                             <div class="modal-data-item">
                                 <div class="modal-data-value">100%</div>
@@ -1284,7 +1359,7 @@
                             </div>
                             <div class="cert-item">
                                 <div class="cert-icon">🌿</div>
-                                <div class="cert-name">USDA<br>生物基认证</div>
+                                <div class="cert-name">USDA<br>植物基认证</div>
                             </div>
                             <div class="cert-item">
                                 <div class="cert-icon">♻️</div>
@@ -1346,8 +1421,8 @@
                         <p class="modal-text">空气→材料→支撑→智能→香氛，五大标准闭环协同，打造家庭健康生态系统。</p>
                     </div>
                     <div class="modal-section">
-                        <div class="modal-section-title">中医专家解读</div>
-                        <p class="modal-text">名中医专家团队根据睡眠数据，提供个性化生活建议，从饮食、运动到作息全面调理。</p>
+                        <div class="modal-section-title">睡眠专家解读</div>
+                        <p class="modal-text">睡眠专家团队根据睡眠数据，提供个性化生活建议，从饮食、运动到作息全面调理。</p>
                     </div>
                     <div class="modal-section">
                         <div class="modal-section-title">典型改善数据</div>
@@ -1376,7 +1451,7 @@
                             </div>
                             <div class="cert-item">
                                 <div class="cert-icon">🌿</div>
-                                <div class="cert-name">USDA<br>生物基认证</div>
+                                <div class="cert-name">USDA<br>植物基认证</div>
                             </div>
                             <div class="cert-item">
                                 <div class="cert-icon">♻️</div>
